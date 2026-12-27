@@ -9,6 +9,7 @@
 | SV1.0 | 간결판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.0/book.pdf) | [TXT](hanbat-middle-school/SV1.0/manuscript.txt) |
 | SV1.5 | 여백 축소 간결판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.5/book.pdf) | [TXT](hanbat-middle-school/SV1.5/manuscript.txt) |
 | SV1.7 | 페이지 여백 교정판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.7/book.pdf) | [TXT](hanbat-middle-school/SV1.7/manuscript.txt) |
+| SV1.8 | 부 제목 상자 추가 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.8/book.pdf) | [TXT](hanbat-middle-school/SV1.8/manuscript.txt) |
 
 본문은 프롤로그부터 에필로그까지 계산합니다. 모든 버전은 동일한 세 사건과 6부의 구성, 주요 인물, 결말을 공유합니다. SV1.0은 짧은 문단과 대화, 사건의 연결에 집중하여 읽기 부담을 줄였습니다.
 
