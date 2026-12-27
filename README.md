@@ -1,4 +1,13 @@
-
 # Books
 
-도서별 버전 보관함입니다.
+## 한밭 중학교
+한밭중학교에서의 사건들 · 강강도도 지음 · (주)재벌들의 모임
+
+| 버전 | 특징 | 본문 | 전체 | PDF | 편집용 원고 |
+|---|---|---:|---:|---|---|
+| LV1.0 | 확장판 | 81쪽 | 86쪽 | [PDF](hanbat-middle-school/LV1.0/book.pdf) | [TXT](hanbat-middle-school/LV1.0/manuscript.txt) |
+| SV1.0 | 간결판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.0/book.pdf) | [TXT](hanbat-middle-school/SV1.0/manuscript.txt) |
+
+본문은 프롤로그부터 에필로그까지 계산합니다. 두 버전은 동일한 세 사건과 6부의 구성, 주요 인물, 결말을 공유합니다. SV1.0은 짧은 문단과 대화, 사건의 연결에 집중하여 읽기 부담을 줄였습니다.
+
+각 버전은 독립적으로 보존합니다.
