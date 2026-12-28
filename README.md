@@ -21,9 +21,10 @@
 | SV3.6 | 본문 흑백 사진 추가 | 26쪽 | 31쪽 | [PDF](hanbat-middle-school/SV3.6/book.pdf) | [TXT](hanbat-middle-school/SV3.6/manuscript.txt) |
 | SV4.0 | 본문에 흑백 사진 추가 | 26쪽 | 31쪽 | [PDF](hanbat-middle-school/SV4.0/book.pdf) | [TXT](hanbat-middle-school/SV4.0/manuscript.txt) |
 | SV5.0 | 간결 최종 교정판 · 추리·문장·사진 교정, 공정한 판단 부록 4쪽 | 26쪽 | 35쪽 | [PDF](hanbat-middle-school/SV5.0/book.pdf) | [TXT](hanbat-middle-school/SV5.0/manuscript.txt) |
+| USV1.0 | 초간결판 · 쉬운 문장과 세 사건 중심, 공정한 판단 부록 2쪽 | 14쪽 | 19쪽 | [PDF](hanbat-middle-school/USV1.0/book.pdf) | [TXT](hanbat-middle-school/USV1.0/manuscript.txt) |
 
 본문은 프롤로그부터 에필로그까지 계산합니다. LV3.0과 SV5.0에는 본문과 별도로 공정한 판단의 정의·필요한 상황·원칙·사례 비교를 설명하는 부록 4쪽이 포함됩니다. 모든 버전은 동일한 세 사건과 6부의 구성, 주요 인물, 결말을 공유합니다. SV1.0은 짧은 문단과 대화, 사건의 연결에 집중하여 읽기 부담을 줄였습니다.
 
-최신 장편판 LV3.0과 최신 간결판 SV5.0은 책 모음 웹사이트에서 각각 바로 선택할 수 있습니다.
+초간결판 USV1.0은 표지와 목차를 포함해 전체 19쪽이며, 부록 2쪽에서 공정한 판단의 네 가지 요소를 정리합니다. 최신 장편판 LV3.0, 간결판 SV5.0, 초간결판 USV1.0은 책 모음 웹사이트에서 각각 바로 선택할 수 있습니다.
 
 각 버전은 독립적으로 보존합니다.
