@@ -9,6 +9,7 @@
 |---|---|---:|---:|---|---|
 | LV1.0 | 확장판 | 81쪽 | 86쪽 | [PDF](hanbat-middle-school/LV1.0/book.pdf) | [TXT](hanbat-middle-school/LV1.0/manuscript.txt) |
 | LV2.0 | 장편 교정판 · 공정한 판단의 네 가지 요소·추리 개연성·흑백 편집 보완 | 80쪽 | 85쪽 | [PDF](hanbat-middle-school/LV2.0/book.pdf) | [TXT](hanbat-middle-school/LV2.0/manuscript.txt) |
+| LV3.0 | 장편 최종 교정판 · 추리·문장·편집 보완, 공정한 판단 부록 4쪽 | 79쪽 | 88쪽 | [PDF](hanbat-middle-school/LV3.0/book.pdf) | [TXT](hanbat-middle-school/LV3.0/manuscript.txt) |
 | SV1.0 | 간결판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.0/book.pdf) | [TXT](hanbat-middle-school/SV1.0/manuscript.txt) |
 | SV1.5 | 여백 축소 간결판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.5/book.pdf) | [TXT](hanbat-middle-school/SV1.5/manuscript.txt) |
 | SV1.7 | 페이지 여백 교정판 | 25쪽 | 30쪽 | [PDF](hanbat-middle-school/SV1.7/book.pdf) | [TXT](hanbat-middle-school/SV1.7/manuscript.txt) |
@@ -19,9 +20,10 @@
 | SV3.5 | 흑백 삽화와 그래픽 추가 | 26쪽 | 31쪽 | [PDF](hanbat-middle-school/SV3.5/book.pdf) | [TXT](hanbat-middle-school/SV3.5/manuscript.txt) |
 | SV3.6 | 본문 흑백 사진 추가 | 26쪽 | 31쪽 | [PDF](hanbat-middle-school/SV3.6/book.pdf) | [TXT](hanbat-middle-school/SV3.6/manuscript.txt) |
 | SV4.0 | 본문에 흑백 사진 추가 | 26쪽 | 31쪽 | [PDF](hanbat-middle-school/SV4.0/book.pdf) | [TXT](hanbat-middle-school/SV4.0/manuscript.txt) |
+| SV5.0 | 간결 최종 교정판 · 추리·문장·사진 교정, 공정한 판단 부록 4쪽 | 26쪽 | 35쪽 | [PDF](hanbat-middle-school/SV5.0/book.pdf) | [TXT](hanbat-middle-school/SV5.0/manuscript.txt) |
 
-본문은 프롤로그부터 에필로그까지 계산합니다. 모든 버전은 동일한 세 사건과 6부의 구성, 주요 인물, 결말을 공유합니다. SV1.0은 짧은 문단과 대화, 사건의 연결에 집중하여 읽기 부담을 줄였습니다.
+본문은 프롤로그부터 에필로그까지 계산합니다. LV3.0과 SV5.0에는 본문과 별도로 공정한 판단의 정의·필요한 상황·원칙·사례 비교를 설명하는 부록 4쪽이 포함됩니다. 모든 버전은 동일한 세 사건과 6부의 구성, 주요 인물, 결말을 공유합니다. SV1.0은 짧은 문단과 대화, 사건의 연결에 집중하여 읽기 부담을 줄였습니다.
 
-최신 장편판 LV2.0과 최신 간결판 SV4.0은 책 모음 웹사이트에서 각각 바로 선택할 수 있습니다.
+최신 장편판 LV3.0과 최신 간결판 SV5.0은 책 모음 웹사이트에서 각각 바로 선택할 수 있습니다.
 
 각 버전은 독립적으로 보존합니다.
