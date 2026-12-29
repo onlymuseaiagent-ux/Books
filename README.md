@@ -29,3 +29,14 @@
 초간결판 USV1.0은 표지와 목차를 포함해 전체 19쪽이며, 부록 2쪽에서 공정한 판단의 네 가지 요소를 정리합니다. 초간결 교정판 USV2.0은 동일한 19쪽 구성에서 추리의 근거·문장·결말 및 부록을 보완했습니다. 최신 장편판 LV3.0, 간결판 SV5.0, 초간결판 USV2.0은 책 모음 웹사이트에서 각각 바로 선택할 수 있습니다.
 
 각 버전은 독립적으로 보존합니다.
+
+## 판본별 보관 폴더
+
+- [old-version — 이전 판본 13개](hanbat-middle-school/old-version)
+- [newest version — 현행판 3개](hanbat-middle-school/newest%20version)
+- [부가 내역 — 제작 기록 및 안내 이미지](hanbat-middle-school/%EB%B6%80%EA%B0%80%20%EB%82%B4%EC%97%AD)
+  - [프롬프트 및 답변 기록 (TXT)](hanbat-middle-school/%EB%B6%80%EA%B0%80%20%EB%82%B4%EC%97%AD/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%20%EB%B0%8F%20%EB%8B%B5%EB%B3%80%20%EA%B8%B0%EB%A1%9D.txt)
+  - [판본별 변경 내역 (TXT)](hanbat-middle-school/%EB%B6%80%EA%B0%80%20%EB%82%B4%EC%97%AD/%ED%8C%90%EB%B3%B8%EB%B3%84%20%EB%B3%80%EA%B2%BD%20%EB%82%B4%EC%97%AD.txt)
+  - [안내 이미지 3종](hanbat-middle-school/%EB%B6%80%EA%B0%80%20%EB%82%B4%EC%97%AD/%EC%95%88%EB%82%B4%20%EC%9D%B4%EB%AF%B8%EC%A7%80)
+
+기존 16개 판본의 원래 주소와 웹사이트 링크를 그대로 보존하기 위해 새 분류 폴더에 동일한 PDF·원고를 추가했습니다. 원래 Markdown 기록도 삭제하지 않았습니다. 안내 이미지는 생성 당시의 개념도이며 실제 폴더 구조는 이 목록을 기준으로 합니다.

@@ -1,0 +1,55 @@
+한밭 중학교 — 이전 판본 보관소 (13개)
+
+최신판 3개를 제외한 이전 판본을 보관합니다. 원래 저장 경로도 유지되어 기존 링크가 그대로 작동합니다. 이곳의 PDF와 원고는 원본과 동일한 파일입니다.
+
+LV1.0 — 본문 81쪽, 전체 86쪽
+  확장판
+  파일: LV1.0/book.pdf, LV1.0/manuscript.txt
+
+LV2.0 — 본문 80쪽, 전체 85쪽
+  장편 교정판 · 공정한 판단의 네 가지 요소·추리 개연성·흑백 편집 보완
+  파일: LV2.0/book.pdf, LV2.0/manuscript.txt
+
+SV1.0 — 본문 25쪽, 전체 30쪽
+  간결판
+  파일: SV1.0/book.pdf, SV1.0/manuscript.txt
+
+SV1.5 — 본문 25쪽, 전체 30쪽
+  여백 축소 간결판
+  파일: SV1.5/book.pdf, SV1.5/manuscript.txt
+
+SV1.7 — 본문 25쪽, 전체 30쪽
+  페이지 여백 교정판
+  파일: SV1.7/book.pdf, SV1.7/manuscript.txt
+
+SV1.8 — 본문 25쪽, 전체 30쪽
+  부 제목 상자 추가
+  파일: SV1.8/book.pdf, SV1.8/manuscript.txt
+
+SV2.0 — 본문 26쪽, 전체 31쪽
+  공정한 판단 장면 추가
+  파일: SV2.0/book.pdf, SV2.0/manuscript.txt
+
+SV2.5 — 본문 26쪽, 전체 31쪽
+  공정한 판단 네 가지 요소 보강·문장 교정·흑백 편집
+  파일: SV2.5/book.pdf, SV2.5/manuscript.txt
+
+SV3.0 — 본문 26쪽, 전체 31쪽
+  추리 개연성·인물 관계·문장 보완
+  파일: SV3.0/book.pdf, SV3.0/manuscript.txt
+
+SV3.5 — 본문 26쪽, 전체 31쪽
+  흑백 삽화와 그래픽 추가
+  파일: SV3.5/book.pdf, SV3.5/manuscript.txt
+
+SV3.6 — 본문 26쪽, 전체 31쪽
+  본문 흑백 사진 추가
+  파일: SV3.6/book.pdf, SV3.6/manuscript.txt
+
+SV4.0 — 본문 26쪽, 전체 31쪽
+  본문에 흑백 사진 추가
+  파일: SV4.0/book.pdf, SV4.0/manuscript.txt
+
+USV1.0 — 본문 14쪽, 전체 19쪽
+  초간결판 · 쉬운 문장과 세 사건 중심, 공정한 판단 부록 2쪽
+  파일: USV1.0/book.pdf, USV1.0/manuscript.txt
